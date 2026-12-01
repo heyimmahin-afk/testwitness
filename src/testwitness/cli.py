@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-from typing import Any
+from typing import Annotated, Any
 
 import typer
 
@@ -62,9 +62,15 @@ def version() -> None:
 
 @app.command()
 def verify(
-    config: Path = typer.Option(Path("testwitness.json"), "--config", "-c", help="Configuration file."),
-    base: str = typer.Option("", "--base", help="Base Git ref to compare against; overrides config."),
-    output: Path = typer.Option(Path(".testwitness"), "--output", "-o", help="Report directory."),
+    config: Annotated[
+        Path, typer.Option("--config", "-c", help="Configuration file.")
+    ] = Path("testwitness.json"),
+    base: Annotated[
+        str, typer.Option("--base", help="Base Git ref to compare against; overrides config.")
+    ] = "",
+    output: Annotated[
+        Path, typer.Option("--output", "-o", help="Report directory.")
+    ] = Path(".testwitness"),
 ) -> None:
     """Run configured checks and write machine- and human-readable evidence."""
     root = Path.cwd()
