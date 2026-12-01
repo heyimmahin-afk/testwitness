@@ -1,10 +1,12 @@
 """Typed data structures for verification evidence."""
 from __future__ import annotations
+
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timezone
 from typing import Any, Literal
 
 Status = Literal["passed", "failed", "skipped", "not_run", "unknown"]
+
 
 @dataclass(slots=True)
 class CheckResult:
@@ -16,10 +18,12 @@ class CheckResult:
     output: str = ""
     reason: str | None = None
 
+
 @dataclass(slots=True)
 class ChangedFile:
     path: str
     status: str = "modified"
+
 
 @dataclass(slots=True)
 class VerificationReport:
