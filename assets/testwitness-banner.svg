@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">TestWitness — Don't just ship code. Prove it works.</title>
+<desc id="desc">A dark, lime-accented banner for TestWitness, a local-first software verification CLI.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080b08"/><stop offset=".55" stop-color="#111811"/><stop offset="1" stop-color="#050705"/></linearGradient>
+ <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d6ff4f"/><stop offset=".55" stop-color="#9cff22"/><stop offset="1" stop-color="#4bbd20"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#252b27"/><stop offset="1" stop-color="#0b100d"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#8eea25" stop-opacity=".18"/><stop offset="1" stop-color="#8eea25" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="22"/></filter>
+ </defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<ellipse cx="1330" cy="370" rx="430" ry="390" fill="url(#glow)"/>
+<path d="M0 760 C390 640 730 900 1120 760 S1460 640 1600 690" fill="none" stroke="#8edb32" stroke-opacity=".24" stroke-width="2"/>
+<path d="M0 790 C420 680 760 930 1170 790 S1460 700 1600 735" fill="none" stroke="#8edb32" stroke-opacity=".11" stroke-width="22"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <rect x="76" y="54" width="565" height="62" rx="31" fill="#090d0a" stroke="#596253" stroke-opacity=".65"/>
+ <circle cx="111" cy="85" r="17" fill="#f3f5ef"/>
+ <path d="M102 86c0-7 5-12 12-12 5 0 9 3 11 7-2-1-4-1-6 0l-3 3 2 4-4 4-2-3-4 1-2-4z" fill="#101510"/>
+ <text x="145" y="94" fill="#e9eee6" font-size="21" letter-spacing=".3">github.com/heyimmahin-afk/testwitness</text>
+ <text x="1035" y="94" fill="#c6d0c1" font-size="18" letter-spacing="7">BUILD WITH CONFIDENCE</text>
+ <path d="M1420 86h105" stroke="#a9ed36" stroke-width="2"/>
+ <g transform="translate(82 205)">
+  <path d="M94 0 174 34v75c0 72-47 119-80 137-33-18-80-65-80-137V34z" fill="none" stroke="url(#lime)" stroke-width="15" stroke-linejoin="round"/>
+  <path d="m47 117 34 35 66-75" fill="none" stroke="#aaff35" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <text x="310" y="320" font-size="100" font-weight="750" fill="#f6f8f3" letter-spacing="-5">Test<tspan fill="#a8f12f">Witness</tspan></text>
+ <text x="315" y="407" font-size="42" font-weight="400" font-style="italic" fill="#f2f4ee">Don't just ship code.</text>
+ <text x="315" y="460" font-size="42" font-weight="650" font-style="italic" fill="#a9f33b">Prove it works.</text>
+ <text x="86" y="555" font-size="25" fill="#aab3a8">A local-first verification CLI that checks whether</text>
+ <text x="86" y="592" font-size="25" fill="#aab3a8">your software changes have trustworthy test evidence.</text>
+ <g transform="translate(84 680)" fill="none" stroke="#a7ef35" stroke-width="4">
+  <path d="M20 0 42 9v23c0 19-13 31-22 36C11 63-2 51-2 32V9z"/><path d="m8 31 9 9 17-20"/>
+  <circle cx="285" cy="27" r="20"/><path d="m300 42 18 18"/>
+  <path d="M515 5h35l15 15v44h-50z M550 5v16h15 M525 34h28 M525 45h28"/>
+  <rect x="770" y="13" width="39" height="43" rx="7"/><path d="M780 13V5a10 10 0 0 1 20 0v8 M789 32v9"/>
+ </g>
+ <g fill="#e7ece3" font-size="20">
+  <text x="145" y="706">Check test evidence</text><text x="370" y="706">Detect test issues</text>
+  <text x="600" y="706">Generate detailed reports</text><text x="865" y="706">Secure &amp; local-first</text>
+ </g>
+ <g transform="translate(1040 205) rotate(5 230 220)">
+  <rect x="14" y="20" width="430" height="410" rx="24" fill="#000" opacity=".45" filter="url(#shadow)"/>
+  <rect width="430" height="410" rx="23" fill="url(#panel)" stroke="#657064" stroke-opacity=".75" stroke-width="2"/>
+  <circle cx="30" cy="30" r="7" fill="#ff6868"/><circle cx="55" cy="30" r="7" fill="#ffd45c"/><circle cx="80" cy="30" r="7" fill="#6edc73"/>
+  <text x="34" y="88" fill="#f2f5ef" font-size="27" font-weight="650">Verification Report</text>
+  <text x="34" y="119" fill="#a8b2a6" font-size="16">TestWitness · local run</text>
+  <path d="M30 143h370" stroke="#4c574d"/>
+  <g font-size="20" fill="#e8eee5">
+   <circle cx="45" cy="184" r="12" fill="#a5ed36"/><path d="m39 184 5 5 9-11" fill="none" stroke="#15200d" stroke-width="3"/><text x="72" y="191">Unit tests</text><text x="333" y="191" fill="#a9ef3d">Passed</text>
+   <circle cx="45" cy="236" r="12" fill="#a5ed36"/><path d="m39 236 5 5 9-11" fill="none" stroke="#15200d" stroke-width="3"/><text x="72" y="243">Lint checks</text><text x="333" y="243" fill="#a9ef3d">Passed</text>
+   <circle cx="45" cy="288" r="12" fill="#a5ed36"/><path d="m39 288 5 5 9-11" fill="none" stroke="#15200d" stroke-width="3"/><text x="72" y="295">Integration</text><text x="333" y="295" fill="#a9ef3d">Passed</text>
+  </g>
+  <rect x="25" y="330" width="380" height="58" rx="13" fill="#1b2819" stroke="#7cba37" stroke-opacity=".6"/>
+  <circle cx="57" cy="359" r="15" fill="#a8f13a"/><path d="m49 359 6 6 11-13" fill="none" stroke="#17210f" stroke-width="3"/>
+  <text x="85" y="366" fill="#dff6cf" font-size="19" font-weight="650">Evidence captured</text>
+ </g>
+ <rect x="82" y="805" width="225" height="54" rx="27" fill="#111a10" stroke="#80b83b"/>
+ <circle cx="110" cy="832" r="6" fill="#a8f13a"/><text x="132" y="840" font-size="20" fill="#e9f1e3">LOCAL-FIRST CLI</text>
+ <rect x="325" y="805" width="120" height="54" rx="27" fill="#101410" stroke="#596253"/>
+ <text x="353" y="840" font-size="20" fill="#e9f1e3">v0.1.1</text>
+ <text x="1475" y="850" text-anchor="end" font-size="15" letter-spacing="3" fill="#6e7c6a">INDEPENDENT TEST EVIDENCE</text>
+</g>
+</svg>
