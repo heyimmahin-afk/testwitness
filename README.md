@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/testwitness-banner.svg" alt="TestWitness — Don't just ship code. Prove it works." width="100%">
+</p>
+
 # TestWitness
 
 **Independent evidence for software tests.** TestWitness is a local-first CLI that runs explicitly configured checks and creates a machine-readable JSON record plus a shareable HTML report. It is designed for teams reviewing fast-moving and AI-assisted changes who want to see exactly what was executed—not a vague green badge.
