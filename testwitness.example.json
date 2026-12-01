@@ -1,0 +1,7 @@
+{
+  "base": "origin/main",
+  "checks": [
+    {"name": "unit tests", "command": ["python", "-m", "pytest", "-q"], "timeout": 600},
+    {"name": "lint", "command": ["ruff", "check", "src", "tests"], "timeout": 120}
+  ]
+}
