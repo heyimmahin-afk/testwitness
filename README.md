@@ -6,7 +6,7 @@
 
 ## Status
 
-Early development (`0.1.0`). The first release focuses on transparent command execution and evidence reports. Test-impact mapping, suspicious test-change detection, and GitHub PR annotations are planned, not implemented yet.
+Early development (0.1.1). This release strengthens configuration validation, Git path handling, and failure semantics. Test-impact mapping, suspicious test-change detection, and GitHub PR annotations remain planned, not implemented.
 
 ## Install
 
@@ -30,7 +30,7 @@ testwitness verify --config testwitness.json --base origin/main
 
 Reports are written to `.testwitness/report.json` and `.testwitness/report.html`.
 
-Example configuration:
+## Configuration
 
 ```json
 {
@@ -42,27 +42,26 @@ Example configuration:
 }
 ```
 
-Commands are arrays, not shell strings. This avoids shell interpolation and makes the executed argv explicit. Checks are run in the repository root. A missing executable is recorded as `not_run`, not silently treated as a pass.
+The root object accepts only `base` and `checks`. Every check requires a non-empty `command` array of non-empty strings. `timeout` must be a positive number. Commands are argument arrays, never shell strings, and execute in the current working directory without a shell.
+
+## Exit codes
+
+- `0`: at least one check ran and every check passed.
+- `1`: one or more checks failed, could not start, were skipped, or no checks were configured.
+- `2`: invalid/unreadable configuration or report-writing failure.
+
+A check that cannot start is `not_run`; a timed-out command is `failed`. A skipped or unexecuted check is never reported as a successful verification.
 
 ## Evidence model
 
-Each check records its name, status, exact argument vector, exit code when available, duration, output excerpt, and an explanatory reason when it could not run. Overall summaries count `passed`, `failed`, `skipped`, `not_run`, and `unknown` separately. A skipped or unexecuted check is never counted as a pass.
+Each check records its name, exact argument vector, status, exit code when available, duration, output excerpt, and an explanatory reason when it could not run. Overall summaries count `passed`, `failed`, `skipped`, `not_run`, and `unknown` separately.
 
-## Current limitations
+## Security and limitations
 
-- Check commands are user-configured; TestWitness does not infer which tests cover a changed file yet.
-- Git changed-file analysis uses an explicit base ref and currently reports paths/status only.
-- The first release does not inspect test diffs for weakening, deletion, or bypass patterns.
-- Output excerpts are capped; reports are local artifacts and may contain sensitive test output. Review before sharing.
+- Configuration is executable intent: commands run with the permissions of the invoking user. Only run trusted configuration files.
+- Reports may contain sensitive command output. Review them before sharing.
+- Git changed-file analysis requires an explicit base ref and reports paths/status only; it does not infer test coverage.
 - No AI provider or network service is required.
-
-## Roadmap
-
-1. Add test-change risk signals (deleted assertions, skipped tests, weakened expectations) with explainable findings.
-2. Add test-to-source mapping adapters for common Python and TypeScript layouts.
-3. Add a GitHub Actions action and PR summary with least-privilege permissions.
-4. Add report signing / provenance metadata and reproducible fixtures.
-5. Add additional language adapters only with maintainable test coverage.
 
 ## Development
 
