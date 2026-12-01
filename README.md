@@ -6,6 +6,10 @@
 
 **Independent evidence for software tests.** TestWitness is a local-first CLI that runs explicitly configured checks and creates a machine-readable JSON record plus a shareable HTML report. It is designed for teams reviewing fast-moving and AI-assisted changes who want to see exactly what was executed—not a vague green badge.
 
+<p align="center">
+  <a href="https://testwitness-0lbr.arcada.app"><strong>Visit the TestWitness website →</strong></a>
+</p>
+
 > A passing check is evidence about that check only. TestWitness does not prove that software is correct, secure, or regression-free.
 
 ## Status
